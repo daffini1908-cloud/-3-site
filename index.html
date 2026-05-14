@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Today?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background">
+        <!-- Floating elements -->
+        <div class="floating heart">💖</div>
+        <div class="floating flower">🌸</div>
+        <div class="floating sparkle">✨</div>
+        <div class="floating butterfly">🦋</div>
+        <div class="floating heart">💜</div>
+        <div class="floating flower">🌷</div>
+        <div class="floating sparkle">⭐</div>
+        <div class="floating heart">💗</div>
+        <div class="floating flower">🌹</div>
+        <div class="floating sparkle">✨</div>
+        <!-- Blur blobs -->
+        <div class="blur-blob blob1"></div>
+        <div class="blur-blob blob2"></div>
+        <div class="blur-blob blob3"></div>
+    </div>
+    <div class="container">
+        <div class="card" id="main-card">
+            <img src="https://via.placeholder.com/200x150/ffcccc/ffffff?text=Cute+Illustration" alt="Cute illustration" class="illustration">
+            <h1 class="heading">Hi, are you happy today? 💖</h1>
+            <div class="buttons">
+                <button class="btn yes-btn" id="yes-btn">YES 💗</button>
+                <button class="btn no-btn" id="no-btn">NO 🌸</button>
+            </div>
+        </div>
+        <div class="card hidden" id="yay-card">
+            <h1 class="heading">YAY 💖</h1>
+            <p class="message">I'm proud of you for being here today. Even small smiles matter. You're doing better than you think 💜</p>
+        </div>
+        <div class="message-popup" id="message-popup"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
